@@ -4,7 +4,7 @@ From the terminal:
 
 `sudo gem install launchy`
 
-Or if you want it in your rails project:
+Or if you want it in your rails project, addd it to your test/development environment:
 
 `gem 'launchy'`
 
